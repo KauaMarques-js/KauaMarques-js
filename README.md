@@ -41,7 +41,7 @@ Foco em software simples e útil.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KauaMarques-js&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;hide_title=true&amp;hide_rank=true" />
-  <img alt="Estatísticas públicas do GitHub" src="https://github-readme-stats.vercel.app/api?username=KauaMarques-js&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;hide_title=true&amp;hide_rank=true" width="400" />
+
 </picture>
 
 <picture>
